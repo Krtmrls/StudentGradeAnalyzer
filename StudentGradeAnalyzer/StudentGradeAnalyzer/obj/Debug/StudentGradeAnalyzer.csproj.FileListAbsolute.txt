@@ -1,0 +1,10 @@
+C:\Users\morales.415836\source\repos\StudentGradeAnalyzer\StudentGradeAnalyzer\bin\Debug\StudentGradeAnalyzer.exe.config
+C:\Users\morales.415836\source\repos\StudentGradeAnalyzer\StudentGradeAnalyzer\bin\Debug\StudentGradeAnalyzer.exe
+C:\Users\morales.415836\source\repos\StudentGradeAnalyzer\StudentGradeAnalyzer\bin\Debug\StudentGradeAnalyzer.pdb
+C:\Users\morales.415836\source\repos\StudentGradeAnalyzer\StudentGradeAnalyzer\obj\Debug\StudentGradeAnalyzer.csproj.AssemblyReference.cache
+C:\Users\morales.415836\source\repos\StudentGradeAnalyzer\StudentGradeAnalyzer\obj\Debug\StudentGradeAnalyzer.Form1.resources
+C:\Users\morales.415836\source\repos\StudentGradeAnalyzer\StudentGradeAnalyzer\obj\Debug\StudentGradeAnalyzer.Properties.Resources.resources
+C:\Users\morales.415836\source\repos\StudentGradeAnalyzer\StudentGradeAnalyzer\obj\Debug\StudentGradeAnalyzer.csproj.GenerateResource.cache
+C:\Users\morales.415836\source\repos\StudentGradeAnalyzer\StudentGradeAnalyzer\obj\Debug\StudentGradeAnalyzer.csproj.CoreCompileInputs.cache
+C:\Users\morales.415836\source\repos\StudentGradeAnalyzer\StudentGradeAnalyzer\obj\Debug\StudentGradeAnalyzer.exe
+C:\Users\morales.415836\source\repos\StudentGradeAnalyzer\StudentGradeAnalyzer\obj\Debug\StudentGradeAnalyzer.pdb
